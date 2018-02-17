@@ -2,5 +2,5 @@
 
 ### To create submodules
 ```
-git submodule -b ravi-distro url
+git submodule add -b ravi-distro url
 ```
