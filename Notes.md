@@ -2,7 +2,7 @@
 
 ### To create submodules
 ```
-git submodule add -b ravi-distro url
+git submodule add -b ravi-distro <url>
 ```
 
 ### Switching branches in a submodule
