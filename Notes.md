@@ -14,9 +14,12 @@ git config -f .gitmodules submodule.ravi-torch7.branch ravi-distro-aten
 ```
 git submodule update --remote
 ```
+### Syncing with upstream
 
-### CMake
+1. Follow instructions in https://help.github.com/en/articles/configuring-a-remote-for-a-fork
+2. Then https://help.github.com/en/articles/syncing-a-fork
+3. Following that switch to ravi-distro.
+4. Do `git rebase master`
+5. Check everything and then force push.
+6. This may mess up Suravi links - I think due to rebase. The workaround is to remove and add the module again.
 
-```
-cmake -DCMAKE_INSTALL_PREFIX=/Software/ravi -G "Visual Studio 15 2017 Win64" -DLLVM_JIT=ON -DLLVM_DIR=/Software/llvm501r/lib/cmake/llvm ..
-```
