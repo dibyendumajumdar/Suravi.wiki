@@ -14,6 +14,13 @@ git config -f .gitmodules submodule.ravi-torch7.branch ravi-distro-aten
 ```
 git submodule update --remote
 ```
+### Removing a submodule
+```
+1. git submodule deinit -f -- ./submodule    
+2. rm -rf .git/modules/submodule
+3. git rm -f submodule
+```
+
 ### Syncing with upstream
 
 1. Follow instructions in https://help.github.com/en/articles/configuring-a-remote-for-a-fork
