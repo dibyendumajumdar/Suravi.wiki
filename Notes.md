@@ -31,3 +31,6 @@ git submodule update --remote
 6. This may mess up Suravi links - I think due to rebase. The workaround is to remove and add the module again.
 7. See https://stackoverflow.com/questions/16424555/rebasing-a-submodule for a possible solution.
 
+### VC Redist
+
+ copy 'C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\14.26.28720\x64\Microsoft.VC142.CRT\*' C:\Software\ravi\bin\
