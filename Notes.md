@@ -1,5 +1,12 @@
 ## Internal Notes
 
+### Cloning
+
+```
+git clone --recurse-submodules https://github.com/dibyendumajumdar/Suravi.git
+```
+
+
 ### To create submodules
 ```
 git submodule add -b ravi-distro <url>
