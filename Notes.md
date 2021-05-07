@@ -38,6 +38,11 @@ git submodule update --remote
 6. This may mess up Suravi links - I think due to rebase. The workaround is to remove and add the module again.
 7. See https://stackoverflow.com/questions/16424555/rebasing-a-submodule for a possible solution.
 
+More on submodules:
+
+I have trouble syncing projects like luv due to submodules.
+I tried `git submodule update` when I had merge conflicts. This is probably incorrect as it set the modules back to what they were.
+
 ### VC Redist
 
 ```
