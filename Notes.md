@@ -48,3 +48,9 @@ I tried `git submodule update` when I had merge conflicts. This is probably inco
 ```
 copy 'C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\14.26.28720\x64\Microsoft.VC142.CRT\*' C:\Software\ravi\bin\
 ```
+
+latest
+
+```
+copy "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.34.31931\x64\Microsoft.VC143.CRT\vcruntime140.dll"
+```
